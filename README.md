@@ -1,112 +1,127 @@
-House Price Prediction 🏠📊
 
-Predicting house prices using machine learning models to assist buyers, sellers, and real estate agents in making informed decisions.
+# 🏠 House Price Prediction using XGBoost
 
-Table of Contents
+## 📌 Project Overview
 
-Project Overview
+This project focuses on predicting median house values using machine learning techniques. It uses the **California Housing Dataset** and an XGBoost Regression model to understand the relationship between housing characteristics and median house prices.
 
-Objective
+The project covers data exploration, preprocessing, model development, and performance evaluation using Python-based data science libraries.
 
-Dataset
+## 🎯 Objectives
 
-Methodology
+- Explore and understand housing data through exploratory data analysis.
+- Identify features that influence median house values.
+- Prepare the dataset for machine learning.
+- Develop an XGBoost Regression model for house price prediction.
+- Evaluate model performance using regression metrics.
 
-Tools & Technologies
+## 📂 Dataset
 
-Key Learnings
+The project uses the **California Housing Dataset**, obtained through Scikit-learn.
 
-Future Improvements
+- **Total records:** 20,640
+- **Input features:** 8
+- **Target variable:** Median house value
 
-Usage
+### Features
 
-License
+| Feature | Description |
+|---|---|
+| MedInc | Median income in the block group |
+| HouseAge | Median house age |
+| AveRooms | Average number of rooms |
+| AveBedrms | Average number of bedrooms |
+| Population | Block group population |
+| AveOccup | Average household occupancy |
+| Latitude | Geographic latitude |
+| Longitude | Geographic longitude |
 
-Project Overview
+**Target:** `MedHouseVal` – Median house value.
 
-The House Price Prediction project uses machine learning techniques to predict the sale price of houses based on multiple property features like area, location, number of rooms, and more. Accurate predictions can help in pricing strategies, market analysis, and investment planning.
+## 🛠️ Technologies Used
 
-Objective
+- **Programming Language:** Python
+- **Data Manipulation:** Pandas, NumPy
+- **Data Visualization:** Matplotlib, Seaborn
+- **Machine Learning:** Scikit-learn, XGBoost
+- **Development Environment:** Jupyter Notebook / Google Colab
 
-Predict house prices using regression models.
+## ⚙️ Project Workflow
 
-Perform data analysis to understand factors affecting house pricing.
+1. **Data Collection:** Load the California Housing Dataset using Scikit-learn.
+2. **Exploratory Data Analysis:** Examine dataset structure, feature distributions, and statistical information.
+3. **Data Preprocessing:** Prepare input features and target values for model training.
+4. **Train-Test Split:** Divide the dataset into 80% training data and 20% testing data.
+5. **Model Development:** Train an XGBoost Regressor to predict median house values.
+6. **Model Evaluation:** Evaluate the regression model using R² Score and Mean Absolute Error (MAE).
 
-Build a pipeline from data preprocessing to prediction.
+## 📊 Model Evaluation
 
-Dataset
+The model is evaluated using the following metrics:
 
-Features include numerical and categorical variables: square footage, bedrooms, bathrooms, year built, neighborhood, etc.
+- **R² Score:** Measures how well the model explains the variation in house prices.
+- **Mean Absolute Error (MAE):** Measures the average absolute difference between actual and predicted values.
 
-Missing values were handled, categorical features encoded, and data scaled for model training.
+The notebook reports the following training-set results:
 
-Dataset source: Kaggle House Prices Dataset
+- **R² Score:** 0.9436
+- **MAE:** 0.1934
 
-Methodology
+*Note: These are training-set metrics, not test-set performance.*
 
-Data Preprocessing: Handle missing values, encode categorical features, and normalize numerical data.
+## 🚀 How to Run the Project
 
-Exploratory Data Analysis (EDA): Analyze distributions, correlations, and feature importance.
+### 1. Clone the Repository
 
-Model Building:
+```bash
+git clone https://github.com/PallaviSatram/House-Price-Prediction-.git
+```
 
-Linear Regression
+### 2. Navigate to the Project Directory
 
-Decision Tree Regression
+```bash
+cd House-Price-Prediction-
+```
 
-Random Forest Regression
+### 3. Install Required Libraries
 
-XGBoost Regression (Final Model)
+```bash
+pip install numpy pandas matplotlib seaborn scikit-learn xgboost jupyter
+```
 
-Evaluation: Use RMSE and R² metrics to evaluate model accuracy.
+### 4. Launch Jupyter Notebook
 
-Prediction: Generate predicted house prices for unseen data.
+```bash
+jupyter notebook
+```
 
-Tools & Technologies
+### 5. Open the Notebook
 
-Python
+Open `MLproject1House price prediction .ipynb` and execute the cells sequentially.
 
-Pandas & NumPy for data manipulation
+## 📁 Project Structure
 
-Matplotlib & Seaborn for visualization
+```text
+House-Price-Prediction-/
+│
+├── MLproject1House price prediction .ipynb
+└── README.md
+```
 
-Scikit-learn for machine learning models
+## 💡 Key Learnings
 
-XGBoost for gradient boosting regression
+- Gained practical experience in exploratory data analysis.
+- Learned to work with real-world housing datasets.
+- Understood data preprocessing for regression models.
+- Implemented XGBoost for a supervised machine learning task.
+- Evaluated regression performance using R² Score and MAE.
 
-Key Learnings
+## 👩‍💻 Author
 
-Implemented full ML workflow from data preprocessing to model evaluation.
+**Pallavi Satram**
 
-Gained hands-on experience in feature engineering and hyperparameter tuning.
+GitHub: [PallaviSatram](https://github.com/PallaviSatram)
 
-Learned how different features affect house prices.
+---
 
-Strengthened knowledge of regression techniques and performance metrics.
-
-Future Improvements
-
-Add more external features like economic indicators, crime rates, or proximity to amenities.
-
-Deploy the model as a web app for real-time predictions.
-
-Explore deep learning models for better performance.
-
-Usage
-
-Clone the repository:
-
-git clone https://github.com/yourusername/house-price-prediction.git
-
-
-Install dependencies:
-
-pip install -r requirements.txt
-
-
-Run the notebook:
-
-jupyter notebook HousePricePrediction.ipynb
-
-
-Train the model and make predictions on your own dataset.
+⭐ If you find this project interesting, consider giving the repository a star!
